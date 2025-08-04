@@ -1,4 +1,4 @@
-baseURL = 'https://exporl.github.io/auditory-eeg-challenge-2024/'
+baseURL = 'https://zzxgdh.github.io/homepage'
 languageCode = 'en-us'
 title = 'ICASSP 2024: Auditory EEG challenge'
 theme = ["hugo-chart", "arcana"]

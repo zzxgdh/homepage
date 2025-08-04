@@ -1,6 +1,6 @@
 ---
 title: "leaderboard"
-description: "description of the test set for task 1"
+description: "todo"
 menu: task1
 weight: 80
 ---

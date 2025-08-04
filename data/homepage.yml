@@ -1,15 +1,15 @@
 banner:
   enable: false
   image: "images/ICASSP_2024_Web_banner.webp"
-  contents: "**Auditory EEG Decoding Challenge:** _ICASSP 2024_"
+  contents: "**Automatic Song Aesthetics Evaluation Challenge:** _ICASSP 2026_"
   button:
     contents: "Get started"
     url: "#baseline"
 items:
 
   - type: heading
-    heading: Auditory EEG decoding challenge
-    contents: This challenge focuses on establishing a relationship between measured brain activity (EEG) and an auditory stimulus
+    heading: Automatic Song Aesthetics Evaluation Challenge
+    contents: This challenge explores the intersection of computational music analysis and subjective aesthetic perception, aiming to develop models that automatically evaluate the aesthetic quality of songs. 
 
   - type: other
     #heading: Recent Posts
